@@ -591,7 +591,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "click", specifier = ">=8.3.2" },
-    { name = "create-benchmark-service", git = "https://github.com/vals-ai/Valkyrie.git?subdirectory=packages%2Fcreate-benchmark-service&tag=cbs-v0.78.2" },
+    { name = "create-benchmark-service", git = "https://github.com/vals-ai/Valkyrie.git?subdirectory=packages%2Fcreate-benchmark-service&rev=cbs-v0.78.2" },
     { name = "jinja2", specifier = ">=3.0" },
     { name = "model-library", specifier = ">=0.1.41" },
     { name = "pydantic", specifier = ">=2.0" },
@@ -610,7 +610,7 @@ dev = [
 [[package]]
 name = "create-benchmark-service"
 version = "0.78.2"
-source = { git = "https://github.com/vals-ai/Valkyrie.git?subdirectory=packages%2Fcreate-benchmark-service&tag=cbs-v0.78.2#89dff04063329b08c2d3824a53b1f7cd386575c8" }
+source = { git = "https://github.com/vals-ai/Valkyrie.git?subdirectory=packages%2Fcreate-benchmark-service&rev=cbs-v0.78.2#89dff04063329b08c2d3824a53b1f7cd386575c8" }
 dependencies = [
     { name = "aiodocker" },
     { name = "certifi" },
